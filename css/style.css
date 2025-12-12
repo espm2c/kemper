@@ -1,0 +1,170 @@
+html,
+body {
+  font-size: 1.008rem;
+}
+
+figure img {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 840px;
+}
+
+div > img {
+  max-width: 100%;
+}
+
+figcaption {
+  font-style: italic;
+  color: #89ACA0;
+}
+
+.chapter-intro {
+  background-color: #063D2C;
+}
+
+ul.table-of-contents a {
+  color: inherit;
+  text-decoration: none;
+}
+ul.table-of-contents a:hover {
+  text-decoration: underline;
+}
+
+ul.table-of-contents > li {
+  font-size: 21px;
+  color: #89ACA0;
+  margin-bottom: 1em;
+}
+
+ul.table-of-contents > li ul {
+  margin-top: 0.5em;
+}
+
+ul.table-of-contents > li ul > li {
+  font-size: 18px;
+  color: #000;
+  margin-bottom: 0.5em;
+  list-style: none;
+}
+
+ul.table-of-contents > li ul > li ul {
+  margin-top: 0.25em;
+}
+
+ul.table-of-contents > li ul > li ul > li {
+  font-size: 16px;
+  color: #000;
+  margin-bottom: 0.25em;
+  list-style: none;
+}
+
+ul.m {
+  list-style: none;
+  position: relative;
+  padding: 0;
+}
+ul.m > li {
+  padding-left: 2.5em;
+  position: relative;
+}
+ul.m > li::before {
+  content: "";
+  display: block;
+  width: 1.5em;
+  height: 1.5em;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  top: 0;
+  left: 0.75em;
+}
+
+ul.d > li::before {
+  background-size: 37.5%;
+  background-image: url("../image/diamond.svg");
+}
+ul.d > li dl {
+  margin-bottom: 3rem;
+}
+ul.d > li dt {
+  margin-bottom: 1.5rem;
+}
+ul.d > li dd {
+  padding: 0;
+  margin: 0;
+}
+ul.d ul.c li {
+  margin-left: -2.5em;
+}
+
+ul.c li::before {
+  background-size: 75%;
+  background-image: url("../image/checkmark.svg");
+}
+
+ul.a li::before {
+  background-size: 75%;
+  background-image: url("../image/arrow.svg");
+}
+
+.table-wrap {
+  width: 100%;
+  overflow: auto;
+}
+.table-wrap p {
+  margin: 0;
+}
+.table-wrap table {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+.table-wrap tr,
+.table-wrap th,
+.table-wrap td {
+  text-align: left;
+  border: 1px solid #000;
+  padding: 1em;
+}
+.table-wrap th {
+  min-width: 100px;
+}
+.table-wrap table tr:nth-child(2n) {
+  background-color: rgb(241, 241, 241);
+}
+.table-wrap table img {
+  max-width: 100%;
+}
+
+.d-none {
+  display: none !important;
+}
+
+h1 {
+  color: #ACC5BB;
+}
+
+h2 {
+  color: #89ACA0;
+  font-size: 2.88rem;
+}
+
+h3 {
+  color: #063D2C;
+  font-size: 1.92rem;
+}
+
+h4 {
+  color: #063D2C;
+  font-size: 1.44rem;
+}
+
+code {
+  display: block;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 1rem;
+}
+
+svg {
+  max-width: 100%;
+}/*# sourceMappingURL=style.css.map */
